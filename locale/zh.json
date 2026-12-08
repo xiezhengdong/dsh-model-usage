@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "模型用量监控",
+    "description": "监控 DSH 流经的每一次模型调用——包括自定义模型接入——记录提供方、模型、token 用量、时延与调用结果。在右侧栏打开「模型用量」标签页即可查看（每 5 秒自动刷新）；也可让代理调用 model_usage 工具：action 为 summary 查看按提供方/模型分组的用量汇总，recent 查看最近调用记录，providers 查看当前已注册的模型路由。记录保存在内存中，进程重启后清空；在插件配置中设置 logPath 可同时把 JSONL 记录追加到文件。仅记录调用元数据与 token 计数，不保存任何请求内容。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

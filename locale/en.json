@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model usage monitor",
+    "description": "Tracks every model call DSH streams — provider, model, token usage, latency, and outcome — including custom model endpoints. Open the Model usage tab in the right sidebar to watch live stats (auto-refresh every 5s), or ask the agent to call the model_usage tool with action \"summary\" for totals grouped by provider/model, \"recent\" for the latest per-call records, or \"providers\" for the currently registered model routes. Records live in memory and reset when the process exits; set logPath in the plugin config to also append JSONL records to a file. Only call metadata and token counts are stored — no request content leaves the process.",
+    "detail": "docs/DETAIL.md"
+  }
+}
