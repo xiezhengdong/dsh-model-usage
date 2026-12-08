@@ -5,7 +5,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR-USERNAME/dsh-model-usage.git"
+    "url": "git+https://github.com/xiezhengdong/dsh-model-usage.git"
   },
   "description": "Monitors every model call DSH streams through the LLM service — provider, model, tokens, latency, finish reason — and exposes it through the model_usage tool.",
   "exports": {
